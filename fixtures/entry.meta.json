@@ -1,0 +1,9 @@
+{
+  "source": "synthetic (scripts/make-fixture.mjs, xorshift32 seed 0x9e3779b9)",
+  "fileName": "synthetic.bin",
+  "compressionMethod": 8,
+  "crc32": 2836960468,
+  "compressedSize": 174384,
+  "uncompressedSize": 393216,
+  "capturedDeflateBytes": 174384
+}

@@ -1,0 +1,4 @@
+node_modules/
+fixtures/*.tmp
+*.report.json
+NODE-24.16-YAUZL-REGRESSION.md
